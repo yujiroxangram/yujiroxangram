@@ -1,16 +1,33 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Sangram Majhi</h1>
+<h3 align="center">A passionate Java Full Stack Developer 🚀</h3>
 
-<!--
-**yujiroxangram/yujiroxangram** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=yujiroxangram&label=Profile%20views&color=0e75b6&style=flat" alt="yujiroxangram" /> </p>
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on **Tasty Town Spring Boot Backend**
+- 🌱 I’m currently learning **React & Frontend Development**
+- 💬 Ask me about **Java, Spring Boot, MySQL, APIs**
+- 📫 How to reach me: **[LinkedIn](https://linkedin.com/in/sangram-majhi)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack:
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+---
+
+### 📊 GitHub Stats:
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=yujiroxangram&show_icons=true&theme=radical" alt="Sangram's stats" />
+</p>
+
+---
+
+### 🔥 Live Typing Animation (Optional):
+
+```html
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&pause=1000&center=true&width=435&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+%7C+MySQL+%7C+Git" alt="Typing SVG" />
+</p>
