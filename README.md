@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=yujiroxangram&label=Profile%20views&color=0e75b6&style=flat" alt="yujiroxangram" /> </p>
 
-- 🔭 I’m currently working on **Tasty Town Spring Boot Backend**
+- 🔭 I’m currently working on **Tasty Town Spring Boot Backend Under the mentorship of Sir Sai Pranab Patra**
 - 🌱 I’m currently learning **React & Frontend Development**
 - 💬 Ask me about **Java, Spring Boot, MySQL, APIs**
 - 📫 How to reach me: **[LinkedIn](https://linkedin.com/in/sangram-majhi)**
